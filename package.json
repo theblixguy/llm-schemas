@@ -63,7 +63,7 @@
     "zod": "4.4.3"
   },
   "devDependencies": {
-    "oxfmt": "0.54.0",
+    "oxfmt": "0.62.0",
     "oxlint": "1.69.0",
     "typescript": "6.0.3",
     "vitest": "4.1.8"
